@@ -16,11 +16,11 @@ class HomePage extends StatefulWidget {
 
 class _HomePageState extends State<HomePage> {
   List<Widget> myTabs = [
-    const MyTab(iconPath: "lib/icons/donut.png", label: "Donut"),
-    const MyTab(iconPath: "lib/icons/burger.png", label: "Burger"),
-    const MyTab(iconPath: "lib/icons/smoothie.png", label: "Smoothie"),
-    const MyTab(iconPath: "lib/icons/pancakes.png", label: "Pancakes"),
-    const MyTab(iconPath: "lib/icons/pizza.png", label: "Pizza"),
+    const MyTab(iconPath: "lib/icons/monitor.png", label: "Monitores"),
+    const MyTab(iconPath: "lib/icons/teclado.png", label: "Teclados"),
+    const MyTab(iconPath: "lib/icons/raton.png", label: "Ratones"),
+    const MyTab(iconPath: "lib/icons/auricular.png", label: "Auriculares"),
+    const MyTab(iconPath: "lib/icons/gpu.png", label: "Graficas"),
   ];
 
   int totalItems = 0;
@@ -51,12 +51,29 @@ class _HomePageState extends State<HomePage> {
           ),
           actions: [
             Padding(
-              padding: const EdgeInsets.only(right: 24.0),
-              child: IconButton(
-                icon: Icon(Icons.person, color: Colors.grey[800], size: 36),
-                onPressed: () {},
-              ),
-            ),
+  padding: const EdgeInsets.only(right: 24.0),
+  child: PopupMenuButton<String>(
+    icon: Icon(Icons.person, color: Colors.grey[800], size: 36),
+    onSelected: (value) {
+      if (value == 'logout') {
+        Navigator.pushReplacementNamed(context, '/login');
+      }
+    },
+    itemBuilder: (BuildContext context) => [
+      const PopupMenuItem<String>(
+        value: 'logout',
+        child: Row(
+          children: [
+            Icon(Icons.logout, color: Colors.redAccent),
+            SizedBox(width: 10),
+            Text("Cerrar sesión"),
+          ],
+        ),
+      ),
+    ],
+  ),
+)
+
           ],
         ),
         body: Column(

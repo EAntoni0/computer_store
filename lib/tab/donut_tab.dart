@@ -7,14 +7,10 @@ class DonutTab extends StatelessWidget {
   const DonutTab({super.key, required this.onAddToCart});
 
   final List donutOnSale = const [
-    ["Chocolate", "100", Colors.brown, "lib/images/donuts/chocolate_donut.png", "StarBucks"],
-    ["Strawberry", "89", Colors.red, "lib/images/donuts/strawberry_donut.png", "KrispyKreme"],
-    ["Grape", "95", Colors.blue, "lib/images/donuts/grape_donut.png", "Dunkin'"],
-    ["Ice Cream", "30", Colors.brown, "lib/images/donuts/icecream_donut.png", "Oxxo"],
-    ["Chocolate", "100", Colors.brown, "lib/images/donuts/chocolate_donut.png", "StarBucks"],
-    ["Strawberry", "89", Colors.red, "lib/images/donuts/strawberry_donut.png", "KrispyKreme"],
-    ["Grape", "95", Colors.blue, "lib/images/donuts/grape_donut.png", "Dunkin'"],
-    ["Ice Cream", "30", Colors.brown, "lib/images/donuts/icecream_donut.png", "Oxxo"],
+    ["Monitor UltraView", "100", Colors.yellow, "lib/images/monitores/monitor1.jpg", "Samsung"],
+    ["Monitor ProDisplay", "89", Colors.red, "lib/images/monitores/monitor2.jpg", "LG"],
+    ["Monitor VisionX", "95", Colors.blueGrey, "lib/images/monitores/monitor3.jpg", "Dell"],
+    ["Monitor NitroEdge", "30", Colors.indigo, "lib/images/monitores/monitor4.jpg", "Acer"],
   ];
 
   @override

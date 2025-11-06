@@ -35,6 +35,7 @@ class SmoothieTile extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.end,
               children: [
                 Container(
+                  
                   decoration: BoxDecoration(
                     color: smoothieColor[100],
                     borderRadius: BorderRadius.only(

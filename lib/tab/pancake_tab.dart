@@ -8,14 +8,11 @@ class PancakeTab extends StatelessWidget {
   PancakeTab({super.key, required this.onAddToCart});
 
   final List pancakeOnSale = [
-    ["Apple pancakes", "100", Colors.green, "lib/images/pancakes/applepancake.png", "StarBucks"],
-    ["Strawberry pancakes", "89", Colors.red, "lib/images/pancakes/strawberrypancake.png", "KrispyKreme"],
-    ["Grape pancakes", "95", Colors.brown, "lib/images/pancakes/grapepancake.png", "Dunkin'"],
-    ["Ice Cream pancakes", "30", Colors.yellow, "lib/images/pancakes/icecreampancake.png", "Oxxo"],
-    ["Apple pancakes", "100", Colors.green, "lib/images/pancakes/applepancake.png", "StarBucks"],
-    ["Strawberry pancakes", "89", Colors.red, "lib/images/pancakes/strawberrypancake.png", "KrispyKreme"],
-    ["Grape pancakes", "95", Colors.brown, "lib/images/pancakes/grapepancake.png", "Dunkin'"],
-    ["Ice Cream pancakes", "30", Colors.yellow, "lib/images/pancakes/icecreampancake.png", "Oxxo"],
+   ["Headset SonicWave", "150", Colors.blueGrey, "lib/images/auriculares/auricular1.jpg", "Logitech"],
+  ["Headset ThunderBass", "130", Colors.redAccent, "lib/images/auriculares/auricular2.jpg", "HyperX"],
+  ["Headset CrystalSound", "170", Colors.purpleAccent, "lib/images/auriculares/auricular3.jpg", "Razer"],
+  ["Headset AirLite", "120", Colors.teal, "lib/images/auriculares/auricular4.jpg", "Corsair"],
+
   ];
 
   @override

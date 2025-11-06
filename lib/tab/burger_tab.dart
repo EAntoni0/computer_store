@@ -7,14 +7,12 @@ class BurgerTab extends StatelessWidget {
   BurgerTab({super.key, required this.onAddToCart});
 
   final List burgerOnSale = [
-    ["Cheeseburger", "150", Colors.yellow, "lib/images/burgers/cheeseburger.png", "McDonald's"],
-    ["Costi Burger", "120", Colors.orange, "lib/images/burgers/costiburger.png", "Burger King"],
-    ["Bacon Burger", "180", Colors.red, "lib/images/burgers/baconburger.png", "Wendy's"],
-    ["Mushroom Burger", "160", Colors.green, "lib/images/burgers/gurmetburger.png", "Five Guys"],
-    ["Cheeseburger", "150", Colors.yellow, "lib/images/burgers/cheeseburger.png", "McDonald's"],
-    ["Costi Burger", "120", Colors.orange, "lib/images/burgers/costiburger.png", "Burger King"],
-    ["Bacon Burger", "180", Colors.red, "lib/images/burgers/baconburger.png", "Wendy's"],
-    ["Mushroom Burger", "160", Colors.green, "lib/images/burgers/gurmetburger.png", "Five Guys"],
+    
+    ["Teclado Mecánico 1", "120", Colors.blueGrey, "lib/images/teclados/teclado1.jpg", "Logitech"],
+    ["Teclado Gamer 2", "150", Colors.red, "lib/images/teclados/teclado2.jpg", "Razer"],
+    ["Teclado Compacto 3", "110", Colors.orange, "lib/images/teclados/teclado3.jpg", "Corsair"],
+    ["Teclado Inalámbrico 4", "130", Colors.green, "lib/images/teclados/teclado4.jpg", "SteelSeries"],
+
   ];
 
   @override

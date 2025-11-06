@@ -8,14 +8,12 @@ class PizzaTab extends StatelessWidget {
   PizzaTab({super.key, required this.onAddToCart});
 
   final List pizzaOnSale = [
-    ["Margherita Pizza", "100", Colors.green, "lib/images/pizzas/vegetalpizza.png", "Domino's"],
-    ["Pepperoni Pizza", "89", Colors.red, "lib/images/pizzas/peperonipizza.png", "Pizza Hut"],
-    ["Chorrizo Pizza", "95", Colors.brown, "lib/images/pizzas/chorrizopizza.png", "Little Caesars"],
-    ["Cheese Pizza", "30", Colors.yellow, "lib/images/pizzas/cheesepizza.png", "Papa John's"],
-    ["Margherita Pizza", "100", Colors.green, "lib/images/pizzas/vegetalpizza.png", "Domino's"],
-    ["Pepperoni Pizza", "89", Colors.red, "lib/images/pizzas/peperonipizza.png", "Pizza Hut"],
-    ["Chorrizo Pizza", "95", Colors.brown, "lib/images/pizzas/chorrizopizza.png", "Little Caesars"],
-    ["Cheese Pizza", "30", Colors.yellow, "lib/images/pizzas/cheesepizza.png", "Papa John's"],
+    
+  ["NVIDIA GeForce RTX 4090", "1599", Colors.greenAccent, "lib/images/gpus/gpu1.jpg", "NVIDIA"],
+  ["AMD Radeon RX 7900 XT", "999", Colors.redAccent, "lib/images/gpus/gpu2.jpg", "AMD"],
+  ["ASUS ROG Strix RTX 4080", "1399", Colors.blueAccent, "lib/images/gpus/gpu3.jpg", "ASUS"],
+  ["MSI Ventus RTX 4070 Ti", "899", Colors.grey, "lib/images/gpus/gpu4.jpg", "MSI"],
+
   ];
 
   @override

@@ -8,14 +8,10 @@ class SmoothieTab extends StatelessWidget {
   SmoothieTab({super.key, required this.onAddToCart});
 
   final List smoothieOnSale = [
-    ["Apple smoothie", "100", Colors.green, "lib/images/smoothies/applesmoothie.png", "StarBucks"],
-    ["Strawberry smoothie", "89", Colors.red, "lib/images/smoothies/strawberrysmoothie.png", "KrispyKreme"],
-    ["Grape smoothie", "95", Colors.brown, "lib/images/smoothies/grapesmoothie.png", "Dunkin'"],
-    ["Watermelon smoothie", "30", Colors.yellow, "lib/images/smoothies/watermelonsmoothie.png", "Oxxo"],
-    ["Apple smoothie", "100", Colors.green, "lib/images/smoothies/applesmoothie.png", "StarBucks"],
-    ["Strawberry smoothie", "89", Colors.red, "lib/images/smoothies/strawberrysmoothie.png", "KrispyKreme"],
-    ["Grape smoothie", "95", Colors.brown, "lib/images/smoothies/grapesmoothie.png", "Dunkin'"],
-    ["Watermelon smoothie", "30", Colors.yellow, "lib/images/smoothies/watermelonsmoothie.png", "Oxxo"],
+    ["Mouse ErgoPro", "100", Colors.grey, "lib/images/ratones/raton1.jpg", "Logitech"],
+  ["Mouse HyperSpeed", "89", Colors.redAccent, "lib/images/ratones/raton2.jpg", "Razer"],
+  ["Mouse SilentClick", "95", Colors.blueGrey, "lib/images/ratones/raton3.jpg", "HP"],
+  ["Mouse UltraLight", "30", Colors.indigo, "lib/images/ratones/raton4.jpg", "Corsair"],
   ];
 
   @override
